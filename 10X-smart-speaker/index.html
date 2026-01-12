@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10X Smart Speaker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+</head>
+<body>
+  <div class="page">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+  <div class="logo">10X</div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle">☰</div>
+</nav>
+
+
+  <!-- HERO SECTION -->
+<section class="hero">
+  <div class="mouse-glow"></div>
+
+  <!-- BACKGROUNDS -->
+  <div class="glow-bg"></div>
+  <div class="pattern-layer"></div>
+
+  <!-- CONTENT -->
+  <div class="hero-content">
+    <h1>Hear the Future.</h1>
+    <p>AI-powered smart speakers designed for the next generation.</p>
+    <button class="primary-btn" onclick="goToProducts()">
+    Explore Products
+</button>
+
+  </div>
+
+  <!-- SPEAKER -->
+  <div class="hero-speaker">
+    <div class="speaker-glow"></div>
+    <img src="assets/speaker.png" alt="Smart Speaker">
+  </div>
+</section>
+
+
+<script src="js/script.js"></script>
+ <script src="js/tilt.js"></script>
+<script src="js/page-transition.js"></script>
+
+  </div>
+  
+<script>
+  document.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', e => {
+      const href = link.getAttribute('href');
+
+      if (href && !href.startsWith('#')) {
+        e.preventDefault();
+        document.body.classList.add('slide-down-out');
+
+        setTimeout(() => {
+          window.location.href = href;
+        }, 500);
+      }
+    });
+  });
+</script>
+
+
+
+</body>
+
+</html>
